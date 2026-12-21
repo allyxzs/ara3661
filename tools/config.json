@@ -1,0 +1,33 @@
+{
+ "n": 3661,
+ "name": "Parks & Protected Areas Scale & Distance Calculator",
+ "function": "converts map measurements for park circuits: real distance and area from the scale you type in",
+ "palette": "#65a30d",
+ "layout": "ledger",
+ "port": 36610,
+ "defaults": [
+  8.0,
+  25000.0,
+  40.0,
+  1.0
+ ],
+ "result": [
+  2.0,
+  250.0,
+  2.5,
+  2.5
+ ],
+ "inputs": [
+  "Map distance (cm)",
+  "Scale denominator (1:x, enter x)",
+  "Map area (cm2)",
+  "Sheets"
+ ],
+ "outputs": [
+  "Real distance (km)",
+  "Meters per map cm",
+  "Real area (km2)",
+  "Total area, all sheets (km2)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"44\" cy=\"46\" r=\"26\" fill=\"#65a30d\"/><circle cx=\"80\" cy=\"58\" r=\"20\" fill=\"#65a30d\" opacity=\".65\"/><path d=\"M44 68 V106 M80 74 V106 M14 106 H106\" stroke=\"#65a30d\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}

@@ -1,0 +1,10 @@
+name: ara3661
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Parks & Protected Areas Scale & Distance Calculator — converts map measurements for park circuits: real distance and area from the scale you type in (ARA 3661, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3661:
+    main: src/main.cr
